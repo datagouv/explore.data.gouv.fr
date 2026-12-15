@@ -57,7 +57,7 @@
 	"dependencies": {
 		"chartjs-chart-treemap": "^3.1.0",
 		"openapi-explorer": "^2.4.820",
-		"vue-i18n": "^8.28.2",
+		"vue-i18n": "^11.4.22",
 		"vue-meta": "^2.4.0",
 		"yaml-loader": "^0.8.1"
 	}
